@@ -1,4 +1,4 @@
 Welcome to the demtutorial wiki!
 
 
-![equation](http://mathurl.com/j6tvs5d.png)
+Rendering equation ![equation](http://mathurl.com/j6tvs5d.png), using mathURL.
